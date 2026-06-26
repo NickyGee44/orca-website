@@ -6,6 +6,38 @@
   },
   "posts": [
     {
+      "title": "Revolutionizing Freight Audits: A Strategic Imperative for CFOs and Transportation Leaders",
+      "blurb": "Explore how freight audits can transform financial oversight and operational efficiency for CFOs and transportation leaders. This thought leadership piece delves into strategic app",
+      "image": "/block-bg.png",
+      "href": "/blog/revolutionizing-freight-audits",
+      "author": "Orca Intelligence",
+      "date": "2026-06-25"
+    },
+    {
+      "title": "Navigating Parcel Rate Increases and DIM Weight Recalculations in 2026",
+      "blurb": "As 2026 approaches, small-package shippers face challenges with parcel rate increases and DIM weight recalculations. This blog explores how these changes impact margins and the rol",
+      "image": "/block-bg.png",
+      "href": "/blog/navigating-parcel-rate-increases-and-dim",
+      "author": "Orca Intelligence",
+      "date": "2026-06-23"
+    },
+    {
+      "title": "The Hidden Cost of Carrier Contract Drift: A Call for Continuous Freight Audits",
+      "blurb": "Explore how carrier contract drift can erode negotiated rates through amendments, fuel table changes, and accessorial reclassification. Learn why treating freight audits as ongoing",
+      "image": "/block-bg.png",
+      "href": "/blog/the-hidden-cost-of-carrier-contract",
+      "author": "Orca Intelligence",
+      "date": "2026-06-21"
+    },
+    {
+      "title": "Freight Claims Recovery as a Margin-Control Lever: Unlocking Hidden Savings",
+      "blurb": "Explore how systematic freight claims audits can transform under-recovered claims into a consistent savings stream, enhancing your margin control strategy.",
+      "image": "/block-bg.png",
+      "href": "/blog/freight-claims-recovery-as-a-margin",
+      "author": "Orca Intelligence",
+      "date": "2026-06-19"
+    },
+    {
       "title": "Is It Time To Audit Your Auditor?",
       "blurb": "Your legacy freight auditor is likely compromising your profitability. Learn how to audit your auditor using 3 key criteria.",
       "image": "/is-it-time-to-audit-your-auditor-post.png",
@@ -71,4 +103,3 @@
     }
   ]
 }
-
