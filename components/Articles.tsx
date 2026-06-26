@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 
 export default function Articles() {
   const items = [
@@ -32,7 +31,7 @@ export default function Articles() {
               <div className="p-5 sm:p-6">
               <h3 className="text-base sm:text-lg font-medium text-foreground">{it.title}</h3>
               <p className="mt-2 text-foreground/70 text-sm">{it.blurb}</p>
-              <Link href="/blog" className="mt-3 inline-block text-sm text-foreground/80 hover:text-foreground underline underline-offset-4">Read more</Link>
+              <a href="/blog" className="mt-3 inline-block text-sm text-foreground/80 hover:text-foreground underline underline-offset-4">Read more</a>
               </div>
             </article>
           ))}
